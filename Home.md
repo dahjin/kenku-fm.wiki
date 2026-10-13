@@ -19,7 +19,7 @@ versioned Remote API.
 
 | Project | Repository | Current fork version |
 | --- | --- | --- |
-| Kenku FM | [dahjin/kenku-fm](https://github.com/dahjin/kenku-fm) | 1.9.0 |
+| Kenku FM | [dahjin/kenku-fm](https://github.com/dahjin/kenku-fm) | 1.10.3 |
 | Stream Deck plugin | [dahjin/kenku-fm-stream-deck](https://github.com/dahjin/kenku-fm-stream-deck) | 1.1.0 |
 
 The original Kenku FM documentation remains available at
