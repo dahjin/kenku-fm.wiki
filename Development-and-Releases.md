@@ -31,11 +31,12 @@ days.
 The tag must match the version in `package.json`:
 
 ```bash
-git tag v1.9.0
-git push origin v1.9.0
+git tag v1.11.0
+git push origin v1.11.0
 ```
 
 A matching tag creates a
 [GitHub Release](https://github.com/dahjin/kenku-fm/releases) and attaches all
-four platform packages. The fork workflow produces unsigned builds and does not
-have Owlbear Rodeo's private signing credentials or private background assets.
+the Windows installer, Linux ZIP, Debian and RPM packages, and macOS Intel and
+Apple Silicon ZIP packages. The fork workflow produces unsigned builds and does
+not have Owlbear Rodeo's private signing credentials or private background assets.

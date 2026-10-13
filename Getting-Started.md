@@ -9,10 +9,9 @@ of a successful [build workflow run](https://github.com/dahjin/kenku-fm/actions/
 
 Choose the package for your system:
 
-- `linux-x64` for 64-bit Linux.
-- `windows-x64` for 64-bit Windows.
-- `macos-x64` for Intel Macs.
-- `macos-arm64` for Apple Silicon Macs.
+- Linux x64 ZIP, Debian (`.deb`), or RPM (`.rpm`) package.
+- Windows x64 Squirrel installer (`.exe`).
+- macOS ZIP for Intel or Apple Silicon.
 
 These fork packages are unsigned. Your operating system may ask you to confirm
 that you trust the downloaded application.

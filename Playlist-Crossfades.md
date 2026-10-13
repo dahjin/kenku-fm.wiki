@@ -4,10 +4,12 @@ Open **Edit Playlist** and set **Crossfade (seconds)**. The setting is per playl
 from 0 to 30 seconds. Zero disables crossfading and is the default for existing
 playlists. Try 3 seconds for music or a longer fade for ambience.
 
-The player preloads the next eligible track and begins it before the current track
-ends. Both tracks overlap while one fades out and the other fades in. Each overlap
-is capped at half the duration of either track. Slow or failed loads can still
-prevent a seamless transition.
+The player loads the next eligible track shortly before the transition and begins
+it before the current track ends. Waiting until the crossfade window plus five
+seconds of preparation avoids decoding two full tracks when playback first starts,
+which reduces startup stuttering. Both tracks overlap while one fades out and the
+other fades in. Each overlap is capped at half the duration of either track. Slow
+or failed loads can still prevent a seamless transition.
 
 Tag filters, shuffle and repeat determine which track comes next. No next matching
 track means the current track finishes and playback stops. Changes to filters
